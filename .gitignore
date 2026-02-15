@@ -1,0 +1,45 @@
+# Compiled executables
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+Debug/
+Release/
+x64/
+x86/
+
+# Build directories
+build/
+out/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Certificate and signing files
+*.pfx
+*.p12
+*.cer
+*.crt
+*.key
+*.pem
+*.pvk
+*.spc
+*.snk
